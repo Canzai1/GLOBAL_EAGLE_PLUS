@@ -51,121 +51,145 @@
     "/products/tyi-4-axis-5l/": {
       "title": "TYI 4 Axis 5L Agricultural Spraying Drone",
       "family": "agricultural",
+      "inquiryLabel": "TYI 4 Axis 5L",
       "model": "tyi-4-axis-5l"
     },
     "/products/tyi-4-axis-10l/": {
       "title": "TYI 4 Axis 10L Agricultural Spraying Drone",
       "family": "agricultural",
+      "inquiryLabel": "TYI 4 Axis 10L",
       "model": "tyi-4-axis-10l"
     },
     "/products/tyi-4-axis-16l/": {
       "title": "TYI 4 Axis 16L Agricultural Spraying Drone",
       "family": "agricultural",
+      "inquiryLabel": "TYI 4 Axis 16L",
       "model": "tyi-4-axis-16l"
     },
     "/products/tyi-4-axis-21l/": {
       "title": "TYI 4 Axis 21L Agricultural Spraying Drone",
       "family": "agricultural",
+      "inquiryLabel": "TYI 4 Axis 21L",
       "model": "tyi-4-axis-21l"
     },
     "/products/tyi-4-axis-30l/": {
       "title": "TYI 4 Axis 30L Plug-In Agricultural Drone",
       "family": "agricultural",
+      "inquiryLabel": "TYI 4 Axis 30L",
       "model": "tyi-4-axis-30l"
     },
     "/products/tyi-6-axis-10l/": {
       "title": "TYI 6 Axis 10L Agricultural Spraying Drone",
       "family": "agricultural",
+      "inquiryLabel": "TYI 6 Axis 10L",
       "model": "tyi-6-axis-10l"
     },
     "/products/tyi-6-axis-16l/": {
       "title": "TYI 6 Axis 16L Agricultural Spraying Drone",
       "family": "agricultural",
+      "inquiryLabel": "TYI 6 Axis 16L",
       "model": "tyi-6-axis-16l"
     },
     "/products/tyi-6-axis-30l/": {
       "title": "TYI 6 Axis 30L Agricultural Spraying Drone",
       "family": "agricultural",
+      "inquiryLabel": "TYI 6 Axis 30L",
       "model": "tyi-6-axis-30l"
     },
     "/products/tyi-8-axis-16l/": {
       "title": "TYI 8 Axis 16L Agricultural Spraying Drone",
       "family": "agricultural",
+      "inquiryLabel": "TYI 8 Axis 16L",
       "model": "tyi-8-axis-16l"
     },
     "/products/7-inch-fpv-drone/": {
       "title": "7-Inch FPV Drone | Long-Range Video Platform",
       "family": "fpv",
+      "inquiryLabel": "7-Inch FPV Drone",
       "model": "7-inch-fpv-drone"
     },
     "/products/10-inch-fpv-drone/": {
       "title": "10-Inch FPV Drone | Long-Range Video Platform",
       "family": "fpv",
+      "inquiryLabel": "10-Inch FPV Drone",
       "model": "10-inch-fpv-drone"
     },
     "/products/13-inch-fpv-drone-crossbar/": {
       "title": "13-Inch Crossbar FPV Drone | Long-Range Video",
       "family": "fpv",
+      "inquiryLabel": "13-Inch FPV Drone — Crossbar Frame",
       "model": "13-inch-fpv-drone-crossbar"
     },
     "/products/13-inch-fpv-drone-square-tube/": {
       "title": "13-Inch Square-Tube FPV Drone | Long-Range Video",
       "family": "fpv",
+      "inquiryLabel": "13-Inch FPV Drone — Square-Tube Frame",
       "model": "13-inch-fpv-drone-square-tube"
     },
     "/products/13-inch-fpv-drone-ares-frame/": {
       "title": "13-Inch Ares Frame FPV Drone | Long-Range Video",
       "family": "fpv",
+      "inquiryLabel": "13-Inch FPV Drone — Ares Frame",
       "model": "13-inch-fpv-drone-ares-frame"
     },
     "/products/15-inch-fpv-drone/": {
       "title": "15-Inch FPV Drone | Long-Range Video Platform",
       "family": "fpv",
+      "inquiryLabel": "15-Inch FPV Drone",
       "model": "15-inch-fpv-drone"
     },
     "/products/4-axis-5kg-portable-delivery-drone/": {
       "title": "4 Axis 5KG Portable Delivery Drone | TYI Delivery Drone",
       "family": "delivery",
+      "inquiryLabel": "4 Axis 5KG Portable Delivery Drone",
       "model": "4-axis-5kg-portable-delivery-drone"
     },
     "/products/4-axis-5-10kg-long-flight-delivery-drone/": {
       "title": "4 Axis 5KG/10KG Long Flight Delivery Drone | TYI Delivery Drone",
       "family": "delivery",
+      "inquiryLabel": "4 Axis 5KG/10KG Long Flight Delivery Drone",
       "model": "4-axis-5-10kg-long-flight-delivery-drone"
     },
     "/products/6-axis-16kg-delivery-drone/": {
       "title": "6 Axis 16KG Long Flight Delivery Drone | TYI Delivery Drone",
       "family": "delivery",
+      "inquiryLabel": "6 Axis 16KG Long Flight Delivery Drone",
       "model": "6-axis-16kg-delivery-drone"
     },
     "/products/6-axis-30kg-delivery-drone/": {
       "title": "6 Axis 30KG X9 Plus Delivery Drone | TYI",
       "family": "delivery",
+      "inquiryLabel": "6 Axis 30KG Delivery Drone with X9 Plus Motor",
       "model": "6-axis-30kg-delivery-drone"
     },
     "/products/4-axis-5-10kg-long-distance-delivery-drone/": {
       "title": "4 Axis 5KG/10KG Long Distance Delivery Drone | TYI Delivery Drone",
       "family": "delivery",
+      "inquiryLabel": "4 Axis 5KG/10KG Long Distance Delivery Drone",
       "model": "4-axis-5-10kg-long-distance-delivery-drone"
     },
     "/products/4-axis-5-10kg-x6-delivery-drone/": {
       "title": "4 Axis 5KG/10KG Delivery Drone with X6 Motor | TYI Delivery Drone",
       "family": "delivery",
+      "inquiryLabel": "4 Axis 5KG/10KG Delivery Drone with X6 Motor",
       "model": "4-axis-5-10kg-x6-delivery-drone"
     },
     "/products/6-axis-50kg-long-range-delivery-drone/": {
       "title": "6 Axis 50KG Long-Range GPS Delivery Drone | TYI",
       "family": "delivery",
+      "inquiryLabel": "6 Axis 50KG Long Range Delivery Drone with GPS",
       "model": "6-axis-50kg-long-range-delivery-drone"
     },
     "/products/4-axis-22kg-delivery-drone/": {
       "title": "4 Axis 22KG Delivery Drone | TYI Delivery Drone",
       "family": "delivery",
+      "inquiryLabel": "4 Axis 22KG Delivery Drone",
       "model": "4-axis-22kg-delivery-drone"
     },
     "/products/4-axis-5kg-delivery-drone/": {
       "title": "4 Axis 5KG Delivery Drone | TYI Delivery Drone",
       "family": "delivery",
+      "inquiryLabel": "4 Axis 5KG Delivery Drone",
       "model": "4-axis-5kg-delivery-drone"
     },
     "/privacy-policy/": {
@@ -191,61 +215,73 @@
     "/products/tyi-3508-brushless-motor/": {
       "title": "TYI 3508 Brushless Motor | KV400 / KV590 | TYI",
       "family": "motor",
+      "inquiryLabel": "TYI 3508 Brushless Motor",
       "model": "tyi-3508-brushless-motor"
     },
     "/products/tyi-4006-brushless-motor/": {
       "title": "TYI 4006 Brushless Motor | KV380 | TYI",
       "family": "motor",
+      "inquiryLabel": "TYI 4006 Brushless Motor",
       "model": "tyi-4006-brushless-motor"
     },
     "/products/tyi-5008-brushless-motor/": {
       "title": "TYI 5008 Brushless Motor | KV335 / KV400 | TYI",
       "family": "motor",
+      "inquiryLabel": "TYI 5008 Brushless Motor",
       "model": "tyi-5008-brushless-motor"
     },
     "/products/tyi-5010-brushless-motor/": {
       "title": "TYI 5010 Brushless Motor | KV280 / KV340 | TYI",
       "family": "motor",
+      "inquiryLabel": "TYI 5010 Brushless Motor",
       "model": "tyi-5010-brushless-motor"
     },
     "/products/tyi-5010-ii-brushless-motor/": {
       "title": "TYI 5010 II Brushless Motor | KV280 / KV340 | TYI",
       "family": "motor",
+      "inquiryLabel": "TYI 5010 II Brushless Motor",
       "model": "tyi-5010-ii-brushless-motor"
     },
     "/products/tyi-b2807-fpv-motor/": {
       "title": "TYI B2807 FPV Motor | KV1300 | TYI",
       "family": "motor",
+      "inquiryLabel": "TYI B2807 FPV Motor",
       "model": "tyi-b2807-fpv-motor"
     },
     "/products/tyi-b2809-fpv-motor/": {
       "title": "TYI B2809 FPV Motor | KV1250 | TYI",
       "family": "motor",
+      "inquiryLabel": "TYI B2809 FPV Motor",
       "model": "tyi-b2809-fpv-motor"
     },
     "/products/tyi-b2812-fpv-motor/": {
       "title": "TYI B2812 FPV Motor | KV900 | TYI",
       "family": "motor",
+      "inquiryLabel": "TYI B2812 FPV Motor",
       "model": "tyi-b2812-fpv-motor"
     },
     "/products/tyi-b3110-fpv-motor/": {
       "title": "TYI B3110 FPV Motor | KV900 | TYI",
       "family": "motor",
+      "inquiryLabel": "TYI B3110 FPV Motor",
       "model": "tyi-b3110-fpv-motor"
     },
     "/products/tyi-b3112-fpv-motor/": {
       "title": "TYI B3112 FPV Motor | KV900 | TYI",
       "family": "motor",
+      "inquiryLabel": "TYI B3112 FPV Motor",
       "model": "tyi-b3112-fpv-motor"
     },
     "/products/tyi-b3115-fpv-motor/": {
       "title": "TYI B3115 FPV Motor | KV900 | TYI",
       "family": "motor",
+      "inquiryLabel": "TYI B3115 FPV Motor",
       "model": "tyi-b3115-fpv-motor"
     },
     "/products/tyi-cf5015-fpv-motor/": {
       "title": "TYI CF5015 FPV Motor | KV410 confirmed | TYI",
       "family": "motor",
+      "inquiryLabel": "TYI CF5015 FPV Motor",
       "model": "tyi-cf5015-fpv-motor"
     }
   };
@@ -373,6 +409,15 @@
     if (!validGrant()) { stopAndReload(false); renderState(true); return; }
     window.gtag('event', name, { ...metadata(), ...extra, send_to: ID, transport_type: 'beacon' });
   }
+
+  // Called only after the inquiry provider accepts a submission. Do not queue
+  // before consent, read form fields, or forward the caller's string to GA.
+  window.tjwuavTrackInquiry = function (selectedModel) {
+    if (!enabled || window.location.pathname.replace(/\/+$/, '') + '/' !== path) return;
+    const known = Object.values(PAGES).find(item => item.model &&
+      (selectedModel === item.inquiryLabel || selectedModel === item.model || selectedModel === item.title));
+    send('generate_lead', { model: known ? known.model : 'not_specified' });
+  };
 
   function scheduleExpiry() {
     window.clearTimeout(expiryTimer);
@@ -525,7 +570,7 @@
     banner.className = 'tjw-analytics-banner';
     banner.setAttribute('aria-label', 'Analytics privacy choices');
     banner.innerHTML = '<h2>Analytics privacy choices</h2>' +
-      '<p>We use optional Google Analytics cookies to understand page visits and email/WhatsApp link clicks. Analytics stays off until you accept. Rejecting will not affect browsing or contacting us. <a href="/privacy-policy/">Privacy Policy</a>.</p>' +
+      '<p>We use optional Google Analytics cookies to measure page visits, contact link clicks and successful inquiry form submissions. Analytics stays off until you accept. Rejecting will not affect browsing or contacting us. <a href="/privacy-policy/">Privacy Policy</a>.</p>' +
       '<div class="tjw-analytics-actions"><button type="button" data-analytics-choice="denied">Reject analytics</button><button type="button" data-analytics-choice="granted">Accept analytics</button></div>' +
       '<p class="tjw-analytics-storage" hidden>Your browser cannot save this choice. Analytics remains off; browsing and contact links still work.</p>';
     storageNote = banner.querySelector('.tjw-analytics-storage');
