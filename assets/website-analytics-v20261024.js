@@ -13,11 +13,11 @@
   const LIFETIME = 180 * 24 * 60 * 60 * 1000;
   const PAGES = {
     "/": {
-      "title": "Complete Agricultural, Delivery & FPV Drones | TYI",
+      "title": "Agricultural Spraying Drones, Delivery & FPV Drones | TYI",
       "family": "general"
     },
     "/agricultural-drones/": {
-      "title": "Agricultural Drones | 5L to 30L Platforms | TYI",
+      "title": "Agricultural Spraying Drones | Compare 5–30 L Models | TYI",
       "family": "agricultural"
     },
     "/delivery-drones/": {
@@ -41,7 +41,7 @@
       "family": "agricultural"
     },
     "/guides/agricultural-spraying-drone-quotation-checklist/": {
-      "title": "Agricultural Spraying Drone Quotation Checklist | TYI",
+      "title": "Agricultural Drone Quote Checklist & RFQ Template | TYI",
       "family": "agricultural"
     },
     "/agricultural-drone-production-line/": {
@@ -61,7 +61,7 @@
       "model": "tyi-4-axis-10l"
     },
     "/products/tyi-4-axis-16l/": {
-      "title": "TYI 4 Axis 16L Agricultural Spraying Drone",
+      "title": "TYI 4 Axis 16L Agricultural Spraying Drone | Specs & Quote",
       "family": "agricultural",
       "inquiryLabel": "TYI 4 Axis 16L",
       "model": "tyi-4-axis-16l"
@@ -73,7 +73,7 @@
       "model": "tyi-4-axis-21l"
     },
     "/products/tyi-4-axis-30l/": {
-      "title": "TYI 4 Axis 30L Plug-In Agricultural Drone",
+      "title": "TYI 4 Axis 30L Agricultural Spraying Drone | Specs & Quote",
       "family": "agricultural",
       "inquiryLabel": "TYI 4 Axis 30L",
       "model": "tyi-4-axis-30l"
@@ -197,7 +197,7 @@
       "family": "general"
     },
     "/about/": {
-      "title": "About TYI | Complete Drone Manufacturer in China",
+      "title": "About TYI | Agricultural Drone Supplier in Wuhan, China",
       "family": "general"
     },
     "/contact/": {
