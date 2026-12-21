@@ -73,7 +73,7 @@
       "model": "tyi-4-axis-21l"
     },
     "/products/tyi-4-axis-30l/": {
-      "title": "TYI 4 Axis 30L Agricultural Spraying Drone | Specs & Quote",
+      "title": "30L Agricultural Spraying Drone | 4-Axis Centrifugal Sprayer | TYI",
       "family": "agricultural",
       "inquiryLabel": "TYI 4 Axis 30L",
       "model": "tyi-4-axis-30l"
