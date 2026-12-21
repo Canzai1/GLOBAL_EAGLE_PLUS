@@ -97,7 +97,7 @@
       "model": "tyi-6-axis-30l"
     },
     "/products/tyi-8-axis-16l/": {
-      "title": "TYI 8 Axis 16L Agricultural Spraying Drone",
+      "title": "TYI 8 Axis 16L Agricultural Spraying Drone | 4 Nozzles & Quote",
       "family": "agricultural",
       "inquiryLabel": "TYI 8 Axis 16L",
       "model": "tyi-8-axis-16l"
