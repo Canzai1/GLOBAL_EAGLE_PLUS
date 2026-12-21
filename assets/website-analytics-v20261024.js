@@ -41,7 +41,7 @@
       "family": "agricultural"
     },
     "/guides/agricultural-spraying-drone-quotation-checklist/": {
-      "title": "Agricultural Drone Quote Checklist & RFQ Template | TYI",
+      "title": "Agricultural Drone Price & Quote Checklist | TYI",
       "family": "agricultural"
     },
     "/agricultural-drone-production-line/": {
