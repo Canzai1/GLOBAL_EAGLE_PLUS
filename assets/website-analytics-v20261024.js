@@ -61,7 +61,7 @@
       "model": "tyi-4-axis-10l"
     },
     "/products/tyi-4-axis-16l/": {
-      "title": "TYI 4 Axis 16L Agricultural Spraying Drone | Specs & Quote",
+      "title": "16L Agricultural Spraying Drone – 4 Axis Specs & Quote | TYI",
       "family": "agricultural",
       "inquiryLabel": "TYI 4 Axis 16L",
       "model": "tyi-4-axis-16l"
